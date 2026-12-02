@@ -1,9 +1,9 @@
-from ai_service import (
+from ai_service_optimized import (
     classify_ticket,
     validate_classification_result
 )
 
-from rag_service import generate_answer
+from rag_service_optimized import generate_answer
 
 
 # ============================================================

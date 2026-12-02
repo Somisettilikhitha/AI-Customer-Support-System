@@ -25,7 +25,7 @@ from message_schemas import (
 # EXISTING RAG AI SERVICE
 # ============================================================
 
-from rag_service import generate_answer
+from rag_service_optimized import generate_answer
 from notification_service import create_notification
 
 # ============================================================
