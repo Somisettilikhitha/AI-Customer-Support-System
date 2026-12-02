@@ -31,14 +31,19 @@ frontend_url = os.getenv("FRONTEND_URL")
 allowed_origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "https://ai-customer-support-system-one.vercel.app",
 ]
 
-if frontend_url:
+if frontend_url and frontend_url not in allowed_origins:
     allowed_origins.append(frontend_url)
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=allowed_origins,
+    allow_origin_regex=(
+        r"https://ai-customer-support-system-[a-z0-9-]+"
+        r"-somisettilikhitha-9382\.vercel\.app"
+    ),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
