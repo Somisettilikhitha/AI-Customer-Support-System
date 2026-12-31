@@ -6,6 +6,8 @@ import {
 } from "react-router-dom";
 
 import Login from "./pages/Login";
+import Landing from "./pages/Landing";
+import Demo from "./pages/Demo";
 import Register from "./pages/Register";
 import ForgotPassword from "./pages/ForgotPassword";
 import ResetPassword from "./pages/ResetPassword";
@@ -149,12 +151,12 @@ function App() {
 
         <Route
           path="/"
-          element={
-            <Navigate
-              to="/login"
-              replace
-            />
-          }
+          element={<Landing />}
+        />
+
+        <Route
+          path="/demo"
+          element={<Demo />}
         />
 
         <Route
