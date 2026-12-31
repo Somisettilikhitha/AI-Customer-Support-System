@@ -64,12 +64,6 @@ function Login() {
       );
 
 
-      console.log(
-        "Login response:",
-        response.data
-      );
-
-
       // --------------------------------------------------------
       // Get token
       // --------------------------------------------------------
@@ -136,16 +130,13 @@ function Login() {
         );
       }
 
-      // --------------------------------------------------------
-      // Show backend error
-      // --------------------------------------------------------
-
+    } catch (error) {
       setError(
         error.response?.data?.detail ||
-        "Invalid email or password"
+        (error.response
+          ? "Invalid email or password"
+          : "Unable to connect to the backend. Please try again.")
       );
-
-
     } finally {
 
       setLoading(false);
