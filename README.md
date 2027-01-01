@@ -22,74 +22,21 @@ An AI-powered customer support platform designed to manage customer queries, sup
 - **AI & NLP:** Transformers, Sentence Transformers, RAG
 - **Tools:** Git, VS Code, Alembic
 
-## 📁Project Structure
+## 🖼️Preview
 
-```text
-AI-Customer-Support-System/
-│
-├── backend/
-│   ├── alembic/
-│   │   └── versions/
-│   │
-│   ├── data/
-│   │   ├── faq_documents.npy
-│   │   └── faq_embeddings.npy
-│   │
-│   ├── main.py
-│   ├── database.py
-│   ├── models.py
-│   │
-│   ├── auth.py
-│   ├── security.py
-│   ├── tickets.py
-│   ├── agent_tickets.py
-│   ├── agent_messages.py
-│   ├── customer_messages.py
-│   ├── admin.py
-│   ├── notifications.py
-│   ├── agent_ai.py
-│   │
-│   ├── schemas.py
-│   ├── ticket_schemas.py
-│   ├── message_schemas.py
-│   ├── admin_schemas.py
-│   ├── agent_schemas.py
-│   ├── activity_schemas.py
-│   │
-│   ├── ai_service.py
-│   ├── ai_analysis_service.py
-│   ├── rag_service.py
-│   ├── rag_search.py
-│   ├── activity_service.py
-│   ├── notification_service.py
-│   ├── generate_embeddings.py
-│   │
-│   ├── requirements.txt
-│   ├── alembic.ini
-│   ├── .env.example
-│   └── .gitignore
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── pages/
-│   │   │   ├── admin/
-│   │   │   ├── agent/
-│   │   │   └── customer/
-│   │   │
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   ├── animations.css
-│   │   ├── index.css
-│   │   └── main.jsx
-│   │
-│   ├── package.json
-│   ├── package-lock.json
-│   └── vite.config.js
-│
-├── .gitignore
-└── README.md
-```
+### Landing Page
+
+![AI Customer Support landing page](frontend/public/landing-preview.png.png)
+
+### Demo
+
+![AI Customer Support demo page](frontend/public/demo-preview.png.png)
+
+## 📁Repository Layout
+
+- `backend/` — FastAPI application, PostgreSQL models and migrations, authentication, ticket workflows, and AI/RAG services.
+- `frontend/` — React and Vite application, including customer, agent, and admin pages.
+- `README.md` — Project overview and setup instructions.
 
 ## 🚀Setup Instructions
 
