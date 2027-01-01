@@ -2,6 +2,10 @@
 
 An AI-powered customer support platform designed to manage customer queries, support tickets, agent assignments, and automated responses.
 
+## 🌐Live Demo
+
+[Open the live application](https://ai-customer-support-system-one.vercel.app/)
+
 ## ✨Features
 
 - User registration and login
